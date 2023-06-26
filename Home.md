@@ -15,7 +15,7 @@
 
 * PUT /api/users/:userid -- edit profile
 
-# Servers (start with partial CRUD)
+# Servers 
 
 * GET /api/servers -- get all servers (public servers)
 
@@ -27,7 +27,7 @@
 
 * DELETE /api/servers/:serverid -- delete server
 
-# Channels (Start with partial CRUD)
+# Channels
 
 * GET /api/servers/:serverid/channel -- get channel list
 

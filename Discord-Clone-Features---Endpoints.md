@@ -33,7 +33,7 @@
 
 * POST /api/servers/:serverid/channel -- create new channel in server
 
-# Messages
+# Posts
 
 * GET /api/channel/:channelid/messages -- get channel messages
 

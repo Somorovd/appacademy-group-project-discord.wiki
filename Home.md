@@ -1,5 +1,5 @@
 
-![](https://cdn.discordapp.com/attachments/1122983405735387250/1123011593475723352/image.png)
+![](https://dbdiagram.io/embed/649a013f02bd1c4a5e193c6f)
 
 # Session
 

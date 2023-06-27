@@ -77,7 +77,9 @@
 
 ### Create Channels
 
-* As a logged in and authorized member, owner or moderator,
+* As a logged in and authorized member, owner or moderator, I can create channels within the server. 
+  * When I click on a + icon next to the channel section heading, a modal comes up to create a new channel with channel type and name.
+    * So that I can better organize different conversations and topics.
 
 ### View Server Channels
 

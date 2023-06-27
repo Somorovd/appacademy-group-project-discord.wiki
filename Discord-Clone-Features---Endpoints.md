@@ -1,7 +1,7 @@
 
 ![](https://cdn.discordapp.com/attachments/1122983405735387250/1123359722498687156/image.png)
 
-# Session
+# Session 
 
 * GET /api/session -- get current user
 
@@ -9,13 +9,13 @@
 
 * DELETE /api/session -- logout
 
-# Users
+# Users (PARTIAL CRUD)
 
 * POST /api/users -- signup
 
 * PUT /api/users/:userid -- edit profile
 
-# Servers 
+# Servers (FULL CRUD)
 
 * GET /api/servers -- get all servers (public servers)
 
@@ -27,13 +27,13 @@
 
 * DELETE /api/servers/:serverid -- delete server
 
-# Channels
+# Channels (PARTIAL CRUD)
 
 * GET /api/servers/:serverid/channel -- get channel list
 
 * POST /api/servers/:serverid/channel -- create new channel in server
 
-# Messages
+# Messages (FULL CRUD)
 
 * GET /api/channel/:channelid/messages -- get channel messages
 
@@ -43,11 +43,11 @@
 
 * DELETE /api/messages/:messageid -- delete message
 
-# ActiveCommunication
+# ActiveCommunication (PARTIAL CRUD)
 
 * GET /api/communication/current
 
-# DirectMessages
+# DirectMessages (FULL CRUD)
 
 * GET /api/communication/:commid/dms -- get direct messages
 

@@ -1,5 +1,5 @@
 
-![](https://cdn.discordapp.com/attachments/1122983405735387250/1123027218050854952/image.png)
+![](https://cdn.discordapp.com/attachments/1122983405735387250/1123359722498687156/image.png)
 
 # Session
 
@@ -33,12 +33,27 @@
 
 * POST /api/servers/:serverid/channel -- create new channel in server
 
-# Posts
+# Messages
 
 * GET /api/channel/:channelid/messages -- get channel messages
 
-* POST /api/channel/:channelid/messages -- create new message
+* POST /api/channel/:channelid/messages -- send new message
 
 * PUT /api/messages/:messageid -- edit message
 
 * DELETE /api/messages/:messageid -- delete message
+
+# ActiveCommunication
+
+* GET /api/communication/current
+
+# DirectMessages
+
+* GET /api/communication/:commid/dms -- get direct messages
+
+* POST /api/communication/:commid/dms -- send new direct message
+
+* PUT /api/dms/:dmid -- edit direct message
+
+* DELETE /api/dms/:dmid-- delete direct message
+

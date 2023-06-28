@@ -18,6 +18,7 @@
 * Users can update and delete servers they have created
 * Users can join public servers
 * Servers have different user roles with different privileges
+* Users can see a list of all server members
 
 ## 3. Channels 
 

@@ -40,4 +40,6 @@
 * New direct messages will be displayed without requiring a refresh (websockets)
 * Users will see their history of direct messages
 
-## 6. Bonus Feature
+## 6. Bonus
+
+* Notifications for unread messages and direct messages

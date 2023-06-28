@@ -11,6 +11,10 @@
 
 ![image](https://github.com/Somorovd/appacademy-group-project-discord/assets/18534469/d4e03da0-4254-4274-9b03-13aa69b6d322)
 
+# Server Discovery
+
+![image](https://github.com/Somorovd/appacademy-group-project-discord/assets/18534469/8de89319-2a6e-45c9-b9cd-0a56e726d174)
+
 # Conversations Page 
 
 ### No conversation selected

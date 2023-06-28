@@ -65,6 +65,8 @@
 
 ### Join A Public Server
 
+### Leave A Server
+
 ### Invite Member to Server
 
 ### Updating Server Information

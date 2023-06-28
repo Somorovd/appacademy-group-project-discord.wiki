@@ -49,17 +49,23 @@
     * I can fill out a form with server name, about, image, and privacy for a new server
       * So that I can talk with people who share my interests
 
-### View My Server
+### View My Servers
 
 * As a logged in user, I want to see the servers that I am a member of.
   * On the application page, there is always a sidebar that shows the icon for each server
     * For easy navigation
 
-## View Server Members
+### View Server Members
 
 * As a logged in and authorized member, I want to see the other members in a server.
   * When I click the members button, a list of users displayed on the right is toggled on or off
     * So I can make friends
+
+### View Public Servers
+
+### Join A Public Server
+
+### Invite Member to Server
 
 ### Updating Server Information
 

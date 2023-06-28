@@ -63,14 +63,6 @@
     * A list of users displayed on the right is toggled on or off
       * So I can make friends
 
-### View Public Servers
-
-### Join A Public Server
-
-### Leave A Server
-
-### Invite Member to Server
-
 ### Updating Server Information
 
 * As a logged in and authorized member, owner or moderator, I want to update the servers information. 
@@ -84,6 +76,26 @@
   * In the server menu dropdown, I can click a delete button 
     * To delete the server after confirming my decision.
       * So that I remove servers no longer in use.
+
+## Membership
+
+### View Public Servers
+
+* As a logged in user, I want to see a list of public servers that I can join.
+  * When I click a browse servers button on the server list sidebar
+    * A grid of public servers is displayed
+      * So that I can find communities that share my interests
+
+### Join A Public Server
+
+* As a logged in user, I want to be able to join public servers
+  * When I click on a public server card
+    * A modal pops up with server details and a join server button
+      * So that I can easily join new communities.
+
+### Leave A Server
+
+### Invite Member to Server
 
 ## Channels
 

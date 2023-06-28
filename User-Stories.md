@@ -95,7 +95,10 @@
 
 ### Leave A Server
 
-### Invite Member to Server
+* As a logged in and authorized member, I want to be able to leave a server I have joined.
+  * In the server menu dropdown, 
+    * I can click a leave server button and confirm my decision
+      * So that I can leave servers I am no longer active in
 
 ## Channels
 
@@ -115,26 +118,88 @@
 
 ### Updating Channel Information
 
+* As a logged in and authorized owner or moderator, I can edit the channel details.
+  * When I click the channel settings button next to the channel name
+    * A modal form pops up to edit the channel
+      * So that I can fix mistakes
+
 ### Deleting Channels
 
-## Messages
+* As a logged in and authorized owner or moderator, I can delete the channel details.
+  * On the channel edit form modal
+    * I can click a delete button that requires confirmation
+      * So that I can remove channels that are no longer required
 
-### Sending Messages
+## Messages 
 
 ### View Messages in a Channel
 
+* As a logged in and authorized member, I can view messages in server channels.
+  * On the channel page
+    * There is a list of all messages sent showing the user, time, and content of the messages
+      * So that I can communicate with other members of the server
+
+### Sending Messages
+
+* As a logged in and authorized member, I can post messages in server channels.
+  * On the channel page
+    * I can enter text into the message textarea form and submit with a button or Enter key 
+      * So that I can communicate with other members of the server
+
 ### Updating Message Contents
 
+* As a logged in and authorized member, I can edit messages I have sent.
+  * On my sent messages
+    * I can press the edit button to display the edit message form and submit with a button or Enter key 
+      * So that I can correct what I want to say
+
 ### Deleting Messages
+* As a logged in and authorized member, I can delete messages I have sent.
+  * On my sent messages
+    * I can press the delete button and confirm my decision to delete
+      * So that I can remove messages I should not have sent
+* As a logged in and authorized owner or moderator, I can delete messages other members have sent.
+  * On any sent messages
+    * I can press the delete button and confirm my decision to delete
+      * So that I can remove any messages that should not have been sent
 
 ## Direct Messages
 
 ### Sending Direct Messages
 
+* As a logged in and authorized user, I can send messages to other users.
+  * On an active direct messages
+    * I can enter text into the message textarea form and submit with a button or Enter key 
+      * So that I can communicate with individual users
+
 ### View Direct Messages
+
+* As a logged in and authorized user, I can view my direct messages with other users
+  * On the direct messages page
+    * There is a list of all users with whom I am direct messaging
+      * So that I can find my previous conversations
+* As a logged in and authorized user, I can view my direct messages with other users
+  * On an active direct message
+    * There is a list of all previous messages sent between me and the other user
+      * So that I can communicate with individual users
 
 ### Updating Direct Message Contents
 
+* As a logged in and authorized user, I can send messages to other users.
+  * On my sent direct message
+    * I can press the edit button to display the edit message form and submit with a button or Enter key 
+      * So that I can correct what I want to say
+
 ### Deleting Direct Messages
 
+* As a logged in and authorized user, I can delete direct messages I have sent.
+  * On my sent direct message
+    * I can press the delete button and confirm my decision to delete
+      * So that I can remove messages I should not have sent
 
+### Initiating a Direct Message
+
+* As a logged in and authorized user, I can start a new direct message conversation with other users
+  * Above my list of existing conversations
+    * I can click a create conversation button and select a user
+      * So that I can make new friends

@@ -37,7 +37,16 @@
 
 # Server
 
+### Server with out user list
+
 ![image](https://github.com/Somorovd/appacademy-group-project-discord/assets/18534469/3894ae49-fa37-411e-8415-e5690a024f1e)
+
+### Server with user list 
+
+![image](https://github.com/Somorovd/appacademy-group-project-discord/assets/18534469/f23f143a-2693-48f6-baf9-abb2eed6200b)
+
+
+
 
 # Channel
 

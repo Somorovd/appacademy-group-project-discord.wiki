@@ -1,5 +1,6 @@
 
-![](https://cdn.discordapp.com/attachments/1122983405735387250/1123359722498687156/image.png)
+![](https://media.discordapp.net/attachments/1122983405735387250/1123711596145942638/image.png)
+
 
 # Session 
 

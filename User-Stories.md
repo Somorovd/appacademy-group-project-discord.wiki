@@ -52,14 +52,16 @@
 ### View My Servers
 
 * As a logged in user, I want to see the servers that I am a member of.
-  * On the application page, there is always a sidebar that shows the icon for each server
-    * For easy navigation
+  * On the application page
+    * there is always a sidebar that shows the icon for each server
+      * For easy navigation
 
 ### View Server Members
 
 * As a logged in and authorized member, I want to see the other members in a server.
-  * When I click the members button, a list of users displayed on the right is toggled on or off
-    * So I can make friends
+  * When I click the members button
+    * A list of users displayed on the right is toggled on or off
+      * So I can make friends
 
 ### View Public Servers
 
@@ -72,28 +74,32 @@
 ### Updating Server Information
 
 * As a logged in and authorized member, owner or moderator, I want to update the servers information. 
-  * When I click on the server menu dropdown, I can click a link to show a server editing form.
-    * So that I can fix any errors I make
+  * In the server menu dropdown, I can click a link
+    * To display a server details editing form.
+      * So that I can fix any errors I make
 
 ### Deleting Servers
 
 * As a logged in and authorized member, owner, I want to delete the servers I have created.
-  * When I click on the server menu dropdown, I can click a delete button to delete the server after confirming my decision.
-    * So that I remove servers no longer in use.
+  * In the server menu dropdown, I can click a delete button 
+    * To delete the server after confirming my decision.
+      * So that I remove servers no longer in use.
 
 ## Channels
 
 ### Create Channels
 
 * As a logged in and authorized member, owner or moderator, I can create channels within the server. 
-  * When I click on a + icon next to the channel section heading, a modal comes up to create a new channel with channel type and name.
-    * So that I can better organize different conversations and topics.
+  * When I click on a + icon next to the channel section heading
+    * A modal comes up to create a new channel with channel type and name.
+      * So that I can better organize different conversations and topics.
 
 ### View Server Channels
 
 * As a logged in and authorized member, I want to see the channels within the server.
-  * When I click on a server's icon, a server navigation sidebar shows the list of channels
-    * For easy navigation
+  * When I click on a server's icon
+    * A server navigation sidebar shows the list of channels
+      * For easy navigation within the server
 
 ### Updating Channel Information
 

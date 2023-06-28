@@ -25,3 +25,23 @@
 
 ![image](https://github.com/Somorovd/appacademy-group-project-discord/assets/18534469/eeb39e65-5339-4661-9a66-84184135cee1)
 
+# Direct Messages
+
+### Sending Direct Message 
+
+![image](https://github.com/Somorovd/appacademy-group-project-discord/assets/18534469/9aec03e6-cbe3-40a8-94be-d803f1cff6f8)
+
+### Editing Direct Message
+
+![image](https://github.com/Somorovd/appacademy-group-project-discord/assets/18534469/485bbfcf-ea22-4c70-b11b-209fe37fc414)
+
+# Server
+
+![image](https://github.com/Somorovd/appacademy-group-project-discord/assets/18534469/3894ae49-fa37-411e-8415-e5690a024f1e)
+
+# Channel
+
+### Create Channel Modal
+
+![image](https://github.com/Somorovd/appacademy-group-project-discord/assets/18534469/0465c17d-f490-4713-9a35-c4afaa9184b7)
+

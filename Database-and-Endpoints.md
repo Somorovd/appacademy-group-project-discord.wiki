@@ -50,9 +50,9 @@
 
 # DirectMessages (FULL CRUD)
 
-* GET /api/communication/:commid/dms -- get direct messages
+* GET /api/communication/:communicationId -- get direct messages
 
-* POST /api/communication/:commid/dms -- send new direct message
+* POST /api/communication/:communicationId -- send new direct message
 
 * PUT /api/dms/:dmid -- edit direct message
 

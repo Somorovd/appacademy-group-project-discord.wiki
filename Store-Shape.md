@@ -29,27 +29,25 @@ store = {
       }
     },
     singleUserServer: { // current viewing
-      [serverId]: {
-        id,
-        ownerId,
-        name,
-        about,
-        image,
-        private,
-        channels: {
-          [channelId]: {
-            id,
-            name,
-            type,
-          }
-        },
-        users: {
-          [userid]: {
-            id,
-            username,
-            avatar,
-            role
-          }
+      id,
+      ownerId,
+      name,
+      about,
+      image,
+      private,
+      channels: {
+        [channelId]: {
+          id,
+          name,
+          type,
+        }
+      },
+      users: {
+        [userid]: {
+          id,
+          username,
+          avatar,
+          role
         }
       }
     },

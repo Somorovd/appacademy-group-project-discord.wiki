@@ -30,9 +30,9 @@
 
 # Channels (PARTIAL CRUD)
 
-* GET /api/servers/:serverid/channel -- get channel list
+* GET /api/servers/:serverid/channels -- get channel list
 
-* POST /api/servers/:serverid/channel -- create new channel in server
+* POST /api/servers/:serverid/channels -- create new channel in server
 
 # Messages (FULL CRUD)
 

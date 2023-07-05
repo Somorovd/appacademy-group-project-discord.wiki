@@ -1,5 +1,4 @@
-
-![](https://media.discordapp.net/attachments/1122983405735387250/1123711596145942638/image.png)
+<img width="1290" alt="concord-schema" src="https://github.com/Somorovd/appacademy-group-project-discord/assets/63130100/70187554-0c74-43c9-ba9d-b7841d0fdc51">
 
 
 # Session 

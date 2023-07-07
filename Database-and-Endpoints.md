@@ -53,7 +53,7 @@
 
 # Direct Message Messages (FULL CRUD)
 
-* GET /api/socket.io ("chat") -- get direct a newly sent direct messages
+* GET /api/socket.io ("chat") -- get a newly sent direct messages
 
 * POST /api/socket.io ("chat") -- send new direct message
 
@@ -63,7 +63,7 @@
 
 # Channel Messages (FULL CRUD)
 
-* GET /api/socket.io ("channel") -- get direct a newly sent direct messages
+* GET /api/socket.io ("channel") -- get a newly sent direct messages
 
 * POST /api/socket.io ("channel") -- send new direct message
 

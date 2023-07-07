@@ -2,7 +2,7 @@
 
 ## Users
 
-### Sign Up
+### Signing Up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the `/signup` page:
@@ -14,7 +14,7 @@
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
 
-### Log in
+### Logging in
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the `/login` page:
@@ -25,7 +25,7 @@
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
 
-### Demo User
+### Demo Users
 
 * As an unregistered and unauthorized user, I would like easy to find and clear buttons on the `/login` page to allow me to visit the site as one of two guests without signing up or logging in.
   * When I'm on the `/login` page:
@@ -34,7 +34,7 @@
     * There are two different demo users.
       * So that I can send messages between them.
 
-### Log Out
+### Logging Out
 
 * As a logged in user, I want to log out by pressing a button on the user menu.
   * On the application page:
@@ -43,28 +43,28 @@
 
 ## Servers
 
-### Create Server
+### Creating Servers
 
 * As a logged in user, I want to be able to create a new server and become the owner of that server.
   * When I click the add button on the server sidebar:
     * I can fill out a form with server name and image.
       * So that I can create a space for people who share my interests.
 
-### Join a Server
+### Joining Servers
 
 * As a logged in user, I want to be able to join new servers.
   * When I click the explore button on the server sidebar:
     * I am navigated to a page with a list of joinable servers.
       * So that I can find a space for people who share my interests.
 
-### View My Servers
+### Viewing Servers
 
 * As a logged in user, I want to see the servers that I am a member of.
   * On the application page:
     * I can see a sidebar that shows the icon for each server I am a member of.
       * For easy navigation.
 
-### Updating Server Information
+### Updating Servers
 
 * As a logged in and authorized owner of a server, I want to update the servers information. 
   * In the server menu drop down:
@@ -80,21 +80,21 @@
 
 ## Channels
 
-### Create Channels
+### Creating Channels
 
 * As a logged in and authorized owner of a server, I can create channels within the server. 
   * When I click on a + icon next to the channel section heading:
     * A modal pops up to create a new channel with channel type and name.
       * So that I can better organize different conversations and topics.
 
-### View Server Channels
+### Viewing Channels
 
 * As a logged in and authorized member of a server, I want to see the channels within that server.
   * When I click on a server's icon:
     * A server navigation sidebar shows the list of channels.
       * For easy navigation within the server.
 
-### Updating Channel Information
+### Updating Channels
 
 * As a logged in and authorized owner of a server, I can edit the channel details with that server.
   * When I click the edit button next to the channel name:
@@ -110,7 +110,7 @@
 
 ## Messages 
 
-### View Messages in a Channel
+### Viewing Messages
 
 * As a logged in and authorized member of a server, I can view messages in that server's channels.
   * On a channel page:
@@ -124,7 +124,7 @@
     * I can submit text from the message input at the bottom.  
       * So that I can communicate with other members of the server.
 
-### Updating Message Contents
+### Updating Messages
 
 * As a logged in and authorized of a server, I can edit messages I have sent in that server's channels.
   * On my sent messages:
@@ -139,9 +139,7 @@
 
 ## Direct Messages
 
-### Sending Direct Messages
-
-### View Direct Messages
+### Viewing Direct Messages
 
 * As a logged in and authorized user, I can view my direct messages with other users
   * On the direct messages page:
@@ -151,7 +149,7 @@
     * There is a list of all previous messages sent between me and the other user.
       * So that I can communicate with individual users.
 
-### Send Direct Messages
+### Sending Direct Messages
 
 * As a logged in and authorized user, I can send messages to other users.
   * On an active direct message:

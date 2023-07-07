@@ -30,7 +30,7 @@ Concord, a Discord clone, is a website for users to join like minded communities
 * Users will see the history of messages sent in each channel.
 * Users can send messages in any channel in any server they have joined.
 * Users can update and delete messages they have sent.
-* All messages features will be displayed without requiring a refresh.
+* All messages features will be displayed without requiring a refresh (websockets).
 
 ## 5. Direct Messages / Conversation
 
@@ -39,4 +39,4 @@ Concord, a Discord clone, is a website for users to join like minded communities
 * Users can see their direct message history with other users. 
 * Users can send new direct messages to any user.
 * Users can update and delete direct messages they have sent.
-* All direct messages features will be displayed without requiring a refresh.
+* All direct messages features will be displayed without requiring a refresh (websockets).

@@ -57,4 +57,18 @@ Note: Direct Message Message (the messages sent within a DM chat) and Channel Me
 
 # Frontend Routes
 
-"/" -- direct user to landing page 
+"/" -- landing page 
+
+"/login" -- login form
+
+"/signup" -- signup form
+
+All routes that start with "/main" display a sidebar with links to the users DMs, joined servers, create a server, and discover servers.
+
+"/main/conversations" -- display all active DMs
+
+"/main/conversations/:conversationId" -- display messages for a specific DM
+
+"/main/channels/:serverId/:channelId" -- display channels within a server and messages within a specific channel.
+
+"main/discover" -- display all public servers

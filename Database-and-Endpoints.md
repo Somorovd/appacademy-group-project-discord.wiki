@@ -3,35 +3,43 @@
 
 # Session 
 
-* GET /api/session -- get current user
+* POST /api/auth/login -- login
 
-* POST /api/session -- login
+* GET /api/auth/logout -- logout
 
-* DELETE /api/session -- logout
+* POST /api/auth/signup -- create new account
 
 # Users (PARTIAL CRUD)
 
-* POST /api/users -- signup
+* GET /api/users/:userId -- display user info
 
-* PUT /api/users/:userid -- edit profile
+* GET /api/users -- display all users
 
 # Servers (FULL CRUD)
 
-* GET /api/servers -- get all servers (public servers)
-
 * GET /api/server/current -- get current user's servers
 
-* POST /api/servers -- create server
+* GET /api/server/join/:serverId -- join a public server (or redirects to server if already joined)
 
-* PUT /api/servers/:serverid -- edit server
+* GET /api/server/:serverId -- get server info with channels if user is a member of server
 
-* DELETE /api/servers/:serverid -- delete server
+* POST /api/server/new -- create a new server
 
-# Channels (PARTIAL CRUD)
+* PUT /api/server/:serverId/edit -- edit server info if owner of server
 
-* GET /api/servers/:serverid/channels -- get channel list
+* DELETE /api/server/:serverId/delete -- delete a server if owner of server
 
-* POST /api/servers/:serverid/channels -- create new channel in server
+* POST /api/server/:serverId/channels -- create a new channel for a server
+
+* GET /api/server/discover -- get all public servers
+
+# Channels (FULL CRUD *create is listed under servers)
+
+* GET /api/channel/:channelId -- get channel list
+
+* PUT /api/channel/:channelId/edit -- edit a channel's name if owner of server
+
+* DELETE /api/channel/:channelId/delete -- delete a channel if owner of server
 
 # Messages (FULL CRUD)
 
@@ -43,17 +51,34 @@
 
 * DELETE /api/messages/:messageid -- delete message
 
-# ActiveCommunication (PARTIAL CRUD)
+# Direct Message Chats (PARTIAL CRUD)
 
-* GET /api/communication/current
+* GET /api/communication/current -- get all active DM communications (show users you have DMs with)
 
-# DirectMessages (FULL CRUD)
+* POST /api/communication/new/:userId -- create a new DM communication
 
-* GET /api/communication/:communicationId -- get direct messages
+* GET /api/communication/user -- get a list of users to create a new DM communication
 
-* POST /api/communication/:communicationId -- send new direct message
+* GET /api/communication/:communicationId -- get all messages of a DM communication
 
-* PUT /api/dms/:dmid -- edit direct message
+# Direct Message Messages (FULL CRUD)
 
-* DELETE /api/dms/:dmid-- delete direct message
+* GET /api/socket.io ("chat") -- get direct a newly sent direct messages
+
+* POST /api/socket.io ("chat") -- send new direct message
+
+* PUT /api/socket.io ("chat") - edit direct message
+
+* DELETE /api/socket.io ("chat") -- delete direct message
+
+# Channel Messages (FULL CRUD)
+
+* GET /api/socket.io ("channel") -- get direct a newly sent direct messages
+
+* POST /api/socket.io ("channel") -- send new direct message
+
+* PUT /api/socket.io ("channel") - edit direct message
+
+* DELETE /api/socket.io ("channel") -- delete direct message
+
 

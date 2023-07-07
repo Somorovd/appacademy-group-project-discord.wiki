@@ -53,7 +53,7 @@
 * GET /api/communication/:communicationId -- get all messages of a DM communication
 
 
-Note: Direct Message Message (the messages sent within a DM chat) and Channel Messages have full CRUD but use sockets so they do not have restful endpoints to list here.
+Note: Direct Message Messages (the messages sent within a DM chat) and Channel Messages have full CRUD but use sockets so they do not have restful endpoints to list here.
 
 # Frontend Routes
 

@@ -1,4 +1,4 @@
-* # React Component List
+# React Component List
 
 * LandingPage
 

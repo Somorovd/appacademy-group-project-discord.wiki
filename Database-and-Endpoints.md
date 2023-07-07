@@ -9,7 +9,7 @@
 
 * POST /api/auth/signup -- create new account
 
-# Users (PARTIAL CRUD)
+# Users
 
 * GET /api/users/:userId -- display user info
 

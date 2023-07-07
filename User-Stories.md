@@ -112,72 +112,62 @@
 
 ### View Messages in a Channel
 
-* As a logged in and authorized member, I can view messages in server channels.
-  * On the channel page
+* As a logged in and authorized member of a server, I can view messages in that server's channels.
+  * On a channel page:
     * There is a list of all messages sent showing the user, time, and content of the messages
       * So that I can communicate with other members of the server
 
 ### Sending Messages
 
-* As a logged in and authorized member, I can post messages in server channels.
-  * On the channel page
-    * I can enter text into the message textarea form and submit with a button or Enter key 
-      * So that I can communicate with other members of the server
+* As a logged in and authorized member of a server, I can post messages in that server's channels.
+  * On the channel page:
+    * I can submit text from the message input at the bottom.  
+      * So that I can communicate with other members of the server.
 
 ### Updating Message Contents
 
-* As a logged in and authorized member, I can edit messages I have sent.
-  * On my sent messages
-    * I can press the edit button to display the edit message form and submit with a button or Enter key 
-      * So that I can correct what I want to say
+* As a logged in and authorized of a server, I can edit messages I have sent in that server's channels.
+  * On my sent messages:
+    * I can press the edit button to update the content of my message.
+      * So that I can correct what I want to say.
 
 ### Deleting Messages
-* As a logged in and authorized member, I can delete messages I have sent.
-  * On my sent messages
-    * I can press the delete button and confirm my decision to delete
-      * So that I can remove messages I should not have sent
-* As a logged in and authorized owner or moderator, I can delete messages other members have sent.
-  * On any sent messages
-    * I can press the delete button and confirm my decision to delete
-      * So that I can remove any messages that should not have been sent
+* As a logged in and authorized member of a server, I can delete messages I have sent in that server's channels.
+  * On my sent messages:
+    * I can press the delete button and confirm my decision to delete.
+      * So that I can remove messages I should not have sent.
 
 ## Direct Messages
 
 ### Sending Direct Messages
 
-* As a logged in and authorized user, I can send messages to other users.
-  * On an active direct messages
-    * I can enter text into the message textarea form and submit with a button or Enter key 
-      * So that I can communicate with individual users
-
 ### View Direct Messages
 
 * As a logged in and authorized user, I can view my direct messages with other users
-  * On the direct messages page
-    * There is a list of all users with whom I am direct messaging
-      * So that I can find my previous conversations
-* As a logged in and authorized user, I can view my direct messages with other users
-  * On an active direct message
-    * There is a list of all previous messages sent between me and the other user
-      * So that I can communicate with individual users
+  * On the direct messages page:
+    * There is a list of all users with whom I am direct messaging.
+      * So that I can find my previous conversations.
+  * On an active direct message:
+    * There is a list of all previous messages sent between me and the other user.
+      * So that I can communicate with individual users.
 
-### Updating Direct Message Contents
+### Send Direct Messages
 
 * As a logged in and authorized user, I can send messages to other users.
-  * On my sent direct message
-    * I can press the edit button to display the edit message form and submit with a button or Enter key 
-      * So that I can correct what I want to say
+  * On an active direct message:
+    * I can submit text form the message input at the bottom.  
+      * So that I can communicate with individual users
+
+### Updating Direct Messages
+
+* As a logged in and authorized user, I can update direct messages I have sent.
+  * On my sent direct message:
+    * I can press the edit button to update the content of my message.
+      * So that I can correct what I want to say.
 
 ### Deleting Direct Messages
 
 * As a logged in and authorized user, I can delete direct messages I have sent.
-  * On my sent direct message
-    * I can press the delete button and confirm my decision to delete
-      * So that I can remove messages I should not have sent
-
-### Initiating a Direct Message
-
-* As a logged in and authorized user, I can start a new direct message conversation with other users
-  * Above my list of existing conversations
-    * I can click a create conversation button and select a user
-      * So that I can make new friends
+  * On my sent direct message:
+    * I can press the delete button and confirm my decision to delete.
+      * So that I can remove messages I should not have sent.

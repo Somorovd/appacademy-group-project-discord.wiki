@@ -57,18 +57,18 @@ Note: Direct Message Messages (the messages sent within a DM chat) and Channel M
 
 # Frontend Routes
 
-"/" -- landing page 
+* "/" -- landing page 
 
-"/login" -- login form
+* "/login" -- login form
 
-"/signup" -- signup form
+* "/signup" -- signup form
 
 All routes that start with "/main" display a sidebar with links to the user's DMs, joined servers, create a server, and discover servers.
 
-"/main/conversations" -- display all active DMs
+* "/main/conversations" -- display all active DMs
 
-"/main/conversations/:conversationId" -- display messages for a specific DM
+* "/main/conversations/:conversationId" -- display messages for a specific DM
 
-"/main/channels/:serverId/:channelId" -- display channels within a server and messages within a specific channel.
+* "/main/channels/:serverId/:channelId" -- display channels within a server and messages within a specific channel.
 
-"main/discover" -- display all public servers
+* "main/discover" -- display all public servers

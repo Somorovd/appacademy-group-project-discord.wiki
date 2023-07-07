@@ -41,16 +41,6 @@
 
 * DELETE /api/channel/:channelId/delete -- delete a channel if owner of server
 
-# Messages (FULL CRUD)
-
-* GET /api/channel/:channelid/messages -- get channel messages
-
-* POST /api/channel/:channelid/messages -- send new message
-
-* PUT /api/messages/:messageid -- edit message
-
-* DELETE /api/messages/:messageid -- delete message
-
 # Direct Message Chats (PARTIAL CRUD)
 
 * GET /api/communication/current -- get all active DM communications (show users you have DMs with)

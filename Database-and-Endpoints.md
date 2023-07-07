@@ -1,6 +1,6 @@
 <img width="1290" alt="concord-schema" src="https://github.com/Somorovd/appacademy-group-project-discord/assets/63130100/70187554-0c74-43c9-ba9d-b7841d0fdc51">
 
-# API endpoints
+# API Endpoints
 
 ## Session 
 
@@ -55,4 +55,6 @@
 
 Note: Direct Message Message (the messages sent within a DM chat) and Channel Messages have full CRUD but use sockets so they do not have restful endpoints to list here.
 
+# Frontend Routes
 
+"/" -- direct user to landing page 

@@ -53,6 +53,6 @@
 
 
 
-** Direct Message Message and Channel Messages have full CRUD but use sockets so there endpoints are not listed here.
+Note: Direct Message Message (the messages sent within a DM chat) and Channel Messages have full CRUD but use sockets so they do not have restful endpoints to list here.
 
 

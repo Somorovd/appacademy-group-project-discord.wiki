@@ -8,7 +8,7 @@
 * LoginFormPage
 
 * MainAppPage
-
+* * ChannelsPage
 * OpenModalButton
 
 * SignupFormPage
@@ -16,7 +16,7 @@
 
 * OpenModalButton
 * SignupFormPage
-* -ChannelsPage
+
 * -ChannelLink
 * -DeletChannelModal
 * -CreateChannelFormModal

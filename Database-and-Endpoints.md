@@ -29,7 +29,7 @@
 
 * DELETE /api/server/:serverId/delete -- delete a server if owner of server
 
-* POST /api/server/:serverId/channels -- create a new channel for a server
+* POST /api/server/:serverId/channels -- create a new channel for a server if owner of server
 
 * GET /api/server/discover -- get all public servers
 

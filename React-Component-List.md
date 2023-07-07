@@ -1,18 +1,24 @@
 * # React Component List
 
+<pre>
 
-* LandingPage
+-LandingPage
 
-* LoginFormPage
+-LoginFormPage
 
-* MainAppPage
-* * ChannelsPage
-* * * ChannelLink
-* * * * DeletChannelModal
-* * *CreateChannelFormModal
-* OpenModalButton
+-MainAppPage
+    -ChannelsPage
+        -ChannelLink
+            -DeleteChannelModal
+        -CreateChannelFormModal
 
-* SignupFormPage
+-OpenModalButton
+
+-SignupFormPage
+
+
+
+</pre>
 
 
 * OpenModalButton
@@ -37,29 +43,3 @@
 * -CreateServerFormModal
 * -UserMenu
 * -UserProfile
-
-
--test
-<pre>
-```
--root
-    -folder1
-        -text1
-        -text2
-    -folder2
-        -text3
-
--hello
-
-
-```
-</pre>
-
--root
-    -folder1
-        -text1
-        -text2
-    -folder2
-        -text3
-
--hello

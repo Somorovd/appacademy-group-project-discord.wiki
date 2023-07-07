@@ -5,7 +5,7 @@
 
 ## LandingPage
 
-* Users can sign up, log in, and log out.
+** MainAppPage
 * Users can use a demo log in to try the site.
 * Users can log in as two different users to send direct messages.
 * Users can't use any features without logging in.
@@ -35,4 +35,3 @@
 -CreateServerFormModal
 -UserMenu
 -UserProfile
--MainAppPage

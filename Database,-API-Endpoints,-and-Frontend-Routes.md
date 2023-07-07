@@ -63,7 +63,7 @@ Note: Direct Message Message (the messages sent within a DM chat) and Channel Me
 
 "/signup" -- signup form
 
-All routes that start with "/main" display a sidebar with links to the users DMs, joined servers, create a server, and discover servers.
+All routes that start with "/main" display a sidebar with links to the user's DMs, joined servers, create a server, and discover servers.
 
 "/main/conversations" -- display all active DMs
 

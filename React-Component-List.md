@@ -1,7 +1,5 @@
 * # React Component List
 
-<pre>
-
 * LandingPage
 
 * LoginFormPage
@@ -52,4 +50,3 @@
 
 * SignupFormPage
 
-</pre>

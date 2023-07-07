@@ -1,8 +1,10 @@
 ```
 store = {
+
   session: {
     user: { ...userData }
   },
+
   servers: {
     allUserServers: {
       [serverId]: { ...serverData }
@@ -19,17 +21,18 @@ store = {
       [serverId]: { ...serverData }
     }
   },
+
   channels: {
     singleChannel: {
       ...channelData,
       messages: [{ ...messageData }]
     }
   },
+
   communications: {
     allCommunications: {
       [commId]: { ...commData }
     },
-
     singleCommunication: {
       communication: { ...commData },
       messages: {
@@ -37,6 +40,7 @@ store = {
       }
     }
   }
+
 }
 
 ```

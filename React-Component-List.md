@@ -2,54 +2,54 @@
 
 <pre>
 
--LandingPage
+* LandingPage
 
--LoginFormPage
+* LoginFormPage
 
--MainAppPage
+* MainAppPage
 
-    -ChannelsPage
+    * ChannelsPage
 
-        -ChannelLink
+        * ChannelLink
 
-            -DeleteChannelModal
+            * DeleteChannelModal
 
-        -CreateChannelFormModal
+        * CreateChannelFormModal
 
-        -MessagePage
+        * MessagePage
 
-        -ServerMenu
+        * ServerMenu
 
-            -DeleteServerModal
+            * DeleteServerModal
 
-            -EditServerModal
+            * EditServerModal
 
-            -LeaveServerModal
+            * LeaveServerModal
 
-    -ConversationsPage
+    * ConversationsPage
 
-        -DirectMessages
+        * DirectMessages
 
-        -NewDmForm
+        * NewDmForm
 
-    -DiscoverPage
+    * DiscoverPage
 
-        -ServerCard
+        * ServerCard
 
-    -MessageCard
+    * MessageCard
 
-    -ServerSidebar
+    * ServerSidebar
 
-        -CreateServerFormModal
+        * CreateServerFormModal
 
-        -ServerSidebarIcon
+        * ServerSidebarIcon
 
-    -UserProfile
+    * UserProfile
 
-        -UserMenu
+        * UserMenu
 
--OpenModalButton
+* OpenModalButton
 
--SignupFormPage
+* SignupFormPage
 
 </pre>

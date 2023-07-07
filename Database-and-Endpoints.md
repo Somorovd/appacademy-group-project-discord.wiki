@@ -15,7 +15,7 @@
 
 * GET /api/users -- display all users
 
-# Servers (FULL CRUD)
+# Servers
 
 * GET /api/server/current -- get current user's servers
 
@@ -33,7 +33,7 @@
 
 * GET /api/server/discover -- get all public servers
 
-# Channels (FULL CRUD *create is listed under servers)
+# Channels
 
 * GET /api/channel/:channelId -- get channel list
 
@@ -41,7 +41,7 @@
 
 * DELETE /api/channel/:channelId/delete -- delete a channel if owner of server
 
-# Direct Message Chats (PARTIAL CRUD)
+# Direct Message Chats
 
 * GET /api/communication/current -- get all active DM communications (show users you have DMs with)
 
@@ -51,24 +51,8 @@
 
 * GET /api/communication/:communicationId -- get all messages of a DM communication
 
-# Direct Message Messages (FULL CRUD)
 
-* GET /api/socket.io ("chat") -- get a newly sent direct messages
 
-* POST /api/socket.io ("chat") -- send new direct message
-
-* PUT /api/socket.io ("chat") - edit direct message
-
-* DELETE /api/socket.io ("chat") -- delete direct message
-
-# Channel Messages (FULL CRUD)
-
-* GET /api/socket.io ("channel") -- get a newly sent direct messages
-
-* POST /api/socket.io ("channel") -- send new direct message
-
-* PUT /api/socket.io ("channel") - edit direct message
-
-* DELETE /api/socket.io ("channel") -- delete direct message
+** Direct Message Message and Channel Messages have full CRUD but use sockets so there endpoints are not listed here.
 
 

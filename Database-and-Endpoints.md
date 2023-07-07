@@ -35,7 +35,7 @@
 
 # Channels
 
-* GET /api/channel/:channelId -- get channel list
+* GET /api/channel/:channelId -- get list of messages in a channel
 
 * PUT /api/channel/:channelId/edit -- edit a channel's name if owner of server
 

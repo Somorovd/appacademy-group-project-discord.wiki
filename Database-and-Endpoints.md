@@ -1,7 +1,8 @@
 <img width="1290" alt="concord-schema" src="https://github.com/Somorovd/appacademy-group-project-discord/assets/63130100/70187554-0c74-43c9-ba9d-b7841d0fdc51">
 
+# API endpoints
 
-# Session 
+## Session 
 
 * POST /api/auth/login -- login
 
@@ -9,13 +10,13 @@
 
 * POST /api/auth/signup -- create new account
 
-# Users
+## Users
 
 * GET /api/users/:userId -- display user info
 
 * GET /api/users -- display all users
 
-# Servers
+## Servers
 
 * GET /api/server/current -- get current user's servers
 
@@ -33,7 +34,7 @@
 
 * GET /api/server/discover -- get all public servers
 
-# Channels
+## Channels
 
 * GET /api/channel/:channelId -- get list of messages in a channel
 
@@ -41,7 +42,7 @@
 
 * DELETE /api/channel/:channelId/delete -- delete a channel if owner of server
 
-# Direct Message Chats
+## Direct Message Chats
 
 * GET /api/communication/current -- get all active DM communications (show users you have DMs with)
 
@@ -50,7 +51,6 @@
 * GET /api/communication/user -- get a list of users to create a new DM communication
 
 * GET /api/communication/:communicationId -- get all messages of a DM communication
-
 
 
 Note: Direct Message Message (the messages sent within a DM chat) and Channel Messages have full CRUD but use sockets so they do not have restful endpoints to list here.

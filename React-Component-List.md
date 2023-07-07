@@ -1,36 +1,36 @@
-# React Component List
+* # React Component List
 
 <pre>
 
-*LandingPage
+-LandingPage
 
-*LoginFormPage
+-LoginFormPage
 
-*MainAppPage
-    *ChannelsPage
-        *ChannelLink
-            *DeleteChannelModal
-        *CreateChannelFormModal
-        *MessagePage
-        *ServerMenu
-            *DeleteServerModal
-            *EditServerModal
-            *LeaveServerModal
-    *ConversationsPage
-        *DirectMessages
-        *NewDmForm
-    *DiscoverPage
-        *ServerCard
-    *MessageCard
-    *ServerSidebar
-        *CreateServerFormModal
-        *ServerSidebarIcon
-    *UserProfile
-        *UserMenu
+-MainAppPage
+    -ChannelsPage
+        -ChannelLink
+            -DeleteChannelModal
+        -CreateChannelFormModal
+        -MessagePage
+        -ServerMenu
+            -DeleteServerModal
+            -EditServerModal
+            -LeaveServerModal
+    -ConversationsPage
+        -DirectMessages
+        -NewDmForm
+    -DiscoverPage
+        -ServerCard
+    -MessageCard
+    -ServerSidebar
+        -CreateServerFormModal
+        -ServerSidebarIcon
+    -UserProfile
+        -UserMenu
 
-*OpenModalButton
+-OpenModalButton
 
-*SignupFormPage
+-SignupFormPage
 
 
 

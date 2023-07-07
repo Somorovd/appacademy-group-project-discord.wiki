@@ -1,7 +1,5 @@
 * # React Component List
 
-* <COOL NAME>, a Discord clone, is a website for users to join like minded communities and have conversations.
-
 
 * LandingPage
 
@@ -9,6 +7,9 @@
 
 * MainAppPage
 * * ChannelsPage
+* * * ChannelLink
+* * * * DeletChannelModal
+* * *CreateChannelFormModal
 * OpenModalButton
 
 * SignupFormPage
@@ -17,9 +18,9 @@
 * OpenModalButton
 * SignupFormPage
 
-* -ChannelLink
-* -DeletChannelModal
-* -CreateChannelFormModal
+
+
+
 * -MessagePage
 * -DeleteServerModal
 * -EditServerModal
